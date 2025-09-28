@@ -67,8 +67,8 @@ data_analysis_of_customer_sales/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/KCprsnlcc/data_analysis_of_customer_sales.git
-   cd data_analysis_of_customer_sales
+   git clone https://github.com/NAIMNoamane/Customer_Sales_Analysis
+   cd Customer_Sales_Analysis
    ```
 
 2. Install the required Python packages:
@@ -111,4 +111,5 @@ The application supports exporting the analysis results in Excel and PDF formats
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+This project is licensed under the MIT License.
